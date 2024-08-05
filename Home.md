@@ -1,11 +1,8 @@
-Welcome to the Si-Stopping-Power-ml wiki!
+#Welcome to the Si-Stopping-Power-ml wiki!
 
 
-To unzip data files:
-
-# stopping-power-ml
-:
-
+#unzip data files
+Run these commands on your cmd
 ```bash
 chmod +x unzip_files.sh
 ```
